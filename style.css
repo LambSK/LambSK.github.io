@@ -1,59 +1,30 @@
-body {
-  font-family: Arial, sans-serif;
-  background-color: #f0f4f8;
-  color: #333;
-  margin: 0;
-  line-height: 1.6;
-}
-
-header {
-  background-color: #2c5282;
-  color: white;
+.random {
+  color: blue;
   text-align: center;
-  padding: 40px 20px;
 }
 
-.tagline {
-  font-size: 18px;
-  opacity: 0.9;
+.center-text {
+  text-align: center;
+  color:white;
 }
 
-section {
-  max-width: 600px;
-  margin: 30px auto;
-  padding: 20px;
-  background-color: white;
-  border-radius: 10px;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+ body {
+  background-image: url("images/BackGround.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
 }
 
-h2 {
-  color: #2c5282;
-}
-
-button {
-  background-color: #3182ce;
-  color: white;
-  border: none;
-  padding: 10px 20px;
-  font-size: 16px;
-  border-radius: 8px;
-  cursor: pointer;
-}
-
-button:hover {
-  background-color: #2b6cb0;
-}
-
-body.dark {
-  background-color: #1a202c;
-  color: #e2e8f0;
-}
-
-body.dark section {
-  background-color: #2d3748;
-}
-
-body.dark h2 {
-  color: #90cdf4;
+.liquid-glass {
+background: rgba(255,255,255,0.2);
+backdrop-filter: blur(25px);
+background-clip:border-box;
+border: 1px solid rgba(255,255,255,0.3)
+background-clip content-box;
+border-radius:25px;
+padding: 18px;
+width: fit-content;
+height: fit-content;
+margin: auto;
 }
