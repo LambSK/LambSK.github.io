@@ -1,11 +1,6 @@
-.random {
-  color: blue;
-  text-align: center;
-}
-
 .center-text {
   text-align: center;
-  color:white;
+  color: rgb(0, 0, 0);
 }
 
  body {
@@ -17,14 +12,53 @@
 }
 
 .liquid-glass {
+.liquid-glass {z-index: 2;}
 background: rgba(255,255,255,0.2);
-backdrop-filter: blur(25px);
-background-clip:border-box;
+backdrop-filter: blur(10px);
+background-clip: border-box;
 border: 1px solid rgba(255,255,255,0.3)
 background-clip content-box;
 border-radius:25px;
-padding: 18px;
+padding: 16px;
 width: fit-content;
 height: fit-content;
 margin: auto;
+position: relative;
+box-shadow:
+ 0 10px 40px rgba(0,0,0,0.5),
+inset 1px 1px 1px rgba(255,255,255,0.7),
+inset -1px -1px 1px rgba(255,255,255,0.35),
+inset 0 0 15px rgba(255,255,255,0.15);
+
+
+}
+
+.liquid-glass2 {
+.liquid-glass2 {z-index: 1;}
+background: rgba(255,255,255,0.2);
+backdrop-filter: blur(10px);
+background-clip: border-box;
+border: 1px solid rgba(255,255,255,0.3)
+background-clip content-box;
+border-radius:25px;
+padding: 16px;
+width: fit-content;
+height: fit-content;
+margin: auto;
+position: relative;
+box-shadow:
+  0 10px 40px rgba(0,0,0,0.5),
+inset 1px 1px 1px rgba(255,255,255,0.7),
+inset -1px -1px 1px rgba(255,255,255,0.35),
+inset 0 0 15px rgba(255,255,255,0.15);
+}
+
+
+
+
+.container {
+display: flex;
+flex-direction: column;
+align-items: center;
+gap: 25px;
 }
